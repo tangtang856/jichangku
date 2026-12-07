@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="机场仓库 jichangku.wiki - 首选机场推荐与测评知识库">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#0f766e"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect x="72" y="72" width="1056" height="486" rx="24" fill="#ffffff" fill-opacity="0.06" stroke="#99f6e4" stroke-opacity="0.25"/>
+  <text x="120" y="210" fill="#5eead4" font-family="system-ui, -apple-system, sans-serif" font-size="28" font-weight="600">jichangku.wiki</text>
+  <text x="120" y="295" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="64" font-weight="700">机场仓库 · 首选机场推荐</text>
+  <text x="120" y="370" fill="#cbd5e1" font-family="system-ui, -apple-system, sans-serif" font-size="30">机场推荐 · 排行 · 实测 · 知识库 · 使用教程 · 博客文章</text>
+  <rect x="120" y="430" width="220" height="48" rx="10" fill="#14b8a6"/>
+  <text x="230" y="462" text-anchor="middle" fill="#042f2e" font-family="system-ui, sans-serif" font-size="22" font-weight="700">客观记录 · 持续更新</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="机场推荐栏目封面：按使用场景筛选首选机场">
+  <rect width="800" height="450" rx="16" fill="#ecfdf5"/>
+  <rect x="48" y="48" width="704" height="354" rx="14" fill="#ffffff" stroke="#a7f3d0" stroke-width="2"/>
+  <rect x="84" y="88" width="140" height="34" rx="8" fill="#0f766e"/>
+  <text x="154" y="111" text-anchor="middle" fill="#ffffff" font-family="system-ui, sans-serif" font-size="16" font-weight="700">机场推荐</text>
+  <text x="84" y="178" fill="#0f172a" font-family="system-ui, sans-serif" font-size="34" font-weight="700">按场景筛选首选机场推荐</text>
+  <text x="84" y="222" fill="#475569" font-family="system-ui, sans-serif" font-size="20">流媒体解锁 · AI 工具访问 · 稳定办公 · 入门性价比</text>
+
+  <rect x="84" y="270" width="190" height="82" rx="10" fill="#f0fdfa" stroke="#5eead4"/>
+  <text x="179" y="306" text-anchor="middle" fill="#0f766e" font-family="system-ui, sans-serif" font-size="17" font-weight="700">AI 与流媒体</text>
+  <text x="179" y="332" text-anchor="middle" fill="#475569" font-family="system-ui, sans-serif" font-size="13">ChatGPT / Netflix 4K</text>
+
+  <rect x="294" y="270" width="190" height="82" rx="10" fill="#f0fdfa" stroke="#5eead4"/>
+  <text x="389" y="306" text-anchor="middle" fill="#0f766e" font-family="system-ui, sans-serif" font-size="17" font-weight="700">稳健主力办公</text>
+  <text x="389" y="332" text-anchor="middle" fill="#475569" font-family="system-ui, sans-serif" font-size="13">IEPL 专线 · 低延迟</text>
+
+  <rect x="504" y="270" width="190" height="82" rx="10" fill="#f0fdfa" stroke="#5eead4"/>
+  <text x="599" y="306" text-anchor="middle" fill="#0f766e" font-family="system-ui, sans-serif" font-size="17" font-weight="700">入门高性价比</text>
+  <text x="599" y="332" text-anchor="middle" fill="#475569" font-family="system-ui, sans-serif" font-size="13">低月付门槛 · 1x 倍率</text>
+</svg>

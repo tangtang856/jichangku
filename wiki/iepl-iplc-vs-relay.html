@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-root="../">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IEPL / IPLC 专线与中转线路的区别与选择 | 机场仓库</title>
+  <meta name="description" content="详细解释跨境网络中直连、BGP 公网中转、IPLC 与 IEPL 专线的工作原理、成本差异及适用场景。" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#0f766e" />
+  <link rel="icon" type="image/svg+xml" href="../images/favicon.svg" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="canonical" href="https://jichangku.wiki/wiki/iepl-iplc-vs-relay.html" />
+  <meta property="og:site_name" content="机场仓库" />
+  <meta property="og:locale" content="zh_CN" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="IEPL / IPLC 专线与中转线路的区别与选择 | 机场仓库" />
+  <meta property="og:description" content="详细解释跨境网络中直连、BGP 公网中转、IPLC 与 IEPL 专线的工作原理、成本差异及适用场景。" />
+  <meta property="og:url" content="https://jichangku.wiki/wiki/iepl-iplc-vs-relay.html" />
+  <meta property="og:image" content="https://jichangku.wiki/images/cover-wiki.svg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="IEPL / IPLC 专线与中转线路的区别与选择 | 机场仓库" />
+  <meta name="twitter:description" content="详细解释跨境网络中直连、BGP 公网中转、IPLC 与 IEPL 专线的工作原理、成本差异及适用场景。" />
+  <meta name="twitter:image" content="https://jichangku.wiki/images/cover-wiki.svg" />
+  <meta property="article:published_time" content="2027-12-07" />
+  <meta property="article:modified_time" content="2027-12-07" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://jichangku.wiki/"},{"@type":"ListItem","position":2,"name":"知识库","item":"https://jichangku.wiki/wiki/"},{"@type":"ListItem","position":3,"name":"IEPL / IPLC 专线与中转线路的区别与选择","item":"https://jichangku.wiki/wiki/iepl-iplc-vs-relay.html"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"IEPL / IPLC 专线与中转线路的区别与选择","description":"详细解释跨境网络中直连、BGP 公网中转、IPLC 与 IEPL 专线的工作原理、成本差异及适用场景。","url":"https://jichangku.wiki/wiki/iepl-iplc-vs-relay.html","mainEntityOfPage":"https://jichangku.wiki/wiki/iepl-iplc-vs-relay.html","image":["https://jichangku.wiki/images/cover-wiki.svg"],"inLanguage":"zh-CN","author":{"@type":"Organization","name":"机场仓库编辑组","url":"https://jichangku.wiki"},"publisher":{"@type":"Organization","name":"机场仓库","url":"https://jichangku.wiki"},"datePublished":"2027-12-07","dateModified":"2027-12-07"}</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="site-brand" href="../index.html">
+        <img src="../images/favicon.svg" alt="机场仓库标志" width="28" height="28" />
+        <span>机场仓库</span>
+      </a>
+      <nav id="site-nav" class="site-nav" aria-label="主导航">
+        <a href="../index.html">首页</a>
+        <a href="../recommend/index.html">机场推荐</a>
+        <a href="../ranking/index.html">机场排行</a>
+        <a href="../reviews/index.html">机场测评</a>
+        <a href="../wiki/index.html" class="active">知识库</a>
+        <a href="../tutorials/index.html">使用教程</a>
+        <a href="../blog/index.html">博客文章</a>
+        <button id="contact-open" class="nav-contact-btn" type="button" aria-label="打开联络我们窗口">联络我们</button>
+      </nav>
+      <div class="header-actions">
+        <button id="search-open" class="btn-icon" type="button" aria-label="打开站内搜索">搜索</button>
+        <button id="theme-toggle" class="btn-icon" type="button" aria-label="切换深浅色主题">外观</button>
+        <button id="menu-toggle" class="btn-icon menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">菜单</button>
+      </div>
+    </div>
+  </header>
+  <div class="doc-layout">
+    <aside class="sidebar" aria-label="栏目侧边栏">
+      <h2 class="sidebar-title">知识库</h2>
+      <ul class="sidebar-list">
+        <li><a href="../wiki/index.html">知识库总览</a></li>
+        <li><a href="../wiki/iepl-iplc-vs-relay.html" class="active">IEPL/IPLC 专线与中转区别</a></li>
+        <li><a href="../wiki/protocols-explained.html">常见代理协议解析</a></li>
+        <li><a href="../wiki/faq.html">机场使用常见问题（FAQ）</a></li>
+      </ul>
+    </aside>
+    <main class="doc-main">
+      <nav class="breadcrumb" aria-label="面包屑导航"><ol><li><a href="../index.html">首页</a></li><li>/</li><li><a href="../wiki/index.html">知识库</a></li><li>/</li><li><span aria-current="page">IEPL / IPLC 专线与中转线路的区别与选择</span></li></ol></nav>
+      <div class="article-meta" aria-label="文章信息与时效性说明">
+      <div class="meta-row">
+        <span><strong>整理：</strong>机场仓库编辑组</span>
+        <span><strong>更新日期：</strong>2027-12-07</span>
+        <span><strong>适用时间：</strong>长期有效（基础网络原理）</span>
+        <span><strong>信息来源：</strong>机场仓库技术资料整理</span>
+      </div>
+      <div class="meta-tags"><span class="tag">知识库</span><span class="tag">IEPL专线</span><span class="tag">IPLC</span><span class="tag">BGP中转</span></div>
+    </div>
+      <article class="doc-article">
+        
+      <h1>IEPL / IPLC 专线与中转线路的区别与选择</h1>
+      <p>在查看各类<strong>首选机场推荐</strong>时，最常看到的标签就是「IEPL 专线」「IPLC」和「BGP 中转」。它们决定了数据从你的设备出发后如何到达海外目标服务器。</p>
+      <h2 id="compare">三种常见传输路径对比</h2>
+      <table>
+        <thead><tr><th>类型</th><th>传输路径特点</th><th>晚高峰稳定性</th><th>成本水平</th><th>适用人群</th></tr></thead>
+        <tbody>
+          <tr><td><strong>海外直连</strong></td><td>本地宽带直接连接海外 VPS</td><td>易受国际出口拥堵影响</td><td>最低</td><td>仅限临时或个人自建备用</td></tr>
+          <tr><td><strong>公网中转（BGP）</strong></td><td>本地 → 国内多线机房 → 海外落地机</td><td>较稳，但高峰期仍有波动可能</td><td>中等</td><td>日常浏览、性价比用户</td></tr>
+          <tr><td><strong>IPLC / IEPL 专线</strong></td><td>本地 → 入口机 → 运营商内网专线 → 落地机</td><td><strong>极高</strong>，绕开公网拥堵段</td><td>较高</td><td>办公、AI 工具、4K 流媒体主力</td></tr>
+        </tbody>
+      </table>
+      <h2 id="defs">什么是 IPLC 与 IEPL？</h2>
+      <ul>
+        <li><strong>IPLC（International Private Leased Circuit）</strong>：传统国际专线，点对点物理或逻辑隔离通道，不经过常规公网路由拥堵节点。</li>
+        <li><strong>IEPL（International Ethernet Private Line）</strong>：基于以太网技术的国际专线，灵活度更高、扩容更方便，目前是中高端机场的主流专线方案。</li>
+      </ul>
+      <h2 id="advice">普通用户该如何选？</h2>
+      <ol>
+        <li><strong>预算充足、重视确定性</strong>：优先选择标注 IEPL/IPLC 专线为主的服务，详见<a href="../recommend/streaming-and-ai.html">流媒体与 AI 工具推荐</a>。</li>
+        <li><strong>预算有限、日常轻度使用</strong>：优质的 BGP 多线中转或低门槛专线（如微风网络、飞猫云）已能满足绝大多数需求，可参考<a href="../recommend/budget-entry.html">入门性价比推荐</a>。</li>
+      </ol>
+      </article>
+      <aside class="article-footer" aria-label="相关内容与栏目导航">
+        <div class="related-box">
+            <h2>相关内容推荐</h2>
+            <ul>
+              <li><a href="../recommend/index.html">首选机场推荐总览</a> — 根据线路类型匹配合适的使用场景</li>
+              <li><a href="../ranking/monthly-stability.html">2027年12月专线与稳定性排行</a> — 查看专线服务对比</li>
+            </ul>
+          </div>
+        <div class="back-links">
+            <a class="btn" href="../wiki/index.html">← 返回「知识库」栏目</a>
+            <a class="btn btn-primary" href="../recommend/index.html">查看首选机场推荐 →</a>
+          </div>
+        <nav class="pager-nav" aria-label="文章顺序导航">
+        <a class="pager-link prev" href="../wiki/index.html">
+          <span class="pager-label">← 上一篇</span>
+          <span class="pager-title">知识库：机场术语、线路原理与常见问题</span>
+        </a>
+        <a class="pager-link next" href="../wiki/protocols-explained.html">
+          <span class="pager-label">下一篇 →</span>
+          <span class="pager-title">常见代理协议解析：Shadowsocks、Trojan、VLESS 与 Hysteria2</span>
+        </a>
+      </nav>
+      </aside>
+    </main>
+    <aside class="toc" aria-label="本页目录">
+      <div class="toc-title">本页目录</div>
+      <ul>
+        <li><a href="#compare">三种常见传输路径对比</a></li>
+        <li><a href="#defs">什么是 IPLC 与 IEPL</a></li>
+        <li><a href="#advice">普通用户该如何选</a></li>
+      </ul>
+    </aside>
+  </div>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p><strong>机场仓库（jichangku.wiki）</strong> — 聚焦首选机场推荐、客观实测、知识百科与客户端使用教程。</p>
+      <div class="footer-links" aria-label="页脚导航">
+        <a href="../recommend/index.html">机场推荐</a>
+        <a href="../ranking/index.html">机场排行</a>
+        <a href="../reviews/index.html">机场测评</a>
+        <a href="../wiki/index.html">知识库</a>
+        <a href="../tutorials/index.html">使用教程</a>
+        <a href="../blog/index.html">博客文章</a>
+        <a href="../about.html">关于我们</a>
+        <a href="../disclaimer.html">免责声明</a>
+      </div>
+      <p>© 2027 机场仓库 (jichangku.wiki) · 仅供信息整理与技术学习参考</p>
+    </div>
+  </footer>
+  <div id="search-modal" class="search-modal" role="dialog" aria-modal="true" aria-label="站内搜索">
+    <div class="search-dialog">
+      <div class="search-input-wrap">
+        <input id="search-input" class="search-input" type="search" placeholder="输入关键词搜索：微风、隐形人、飞猫云、首选机场推荐..." aria-label="搜索站内内容" />
+        <button id="search-close" class="btn-icon" type="button">关闭</button>
+      </div>
+      <div id="search-results" class="search-results"></div>
+    </div>
+  </div>
+  <div id="contact-modal" class="search-modal" role="dialog" aria-modal="true" aria-labelledby="contact-modal-title">
+    <div class="search-dialog contact-dialog">
+      <div class="contact-header">
+        <h2 id="contact-modal-title">联络我们 · 商务合作与信息勘误</h2>
+        <button id="contact-close" class="btn-icon" type="button" aria-label="关闭联络窗口">关闭</button>
+      </div>
+      <div class="contact-body">
+        <p class="contact-lead">感谢访问机场仓库（<code>jichangku.wiki</code>）。如您有<strong>机场测评收录申请、套餐资费更新提醒、商务推广合作或内容勘误建议</strong>，欢迎通过以下官方渠道与我们联系，我们通常会在 24 小时内回复处理。</p>
+        <div class="contact-cards">
+          <div class="contact-card">
+            <div class="contact-card-title">Gmail 官方邮箱（商务合作 / 勘误反馈）</div>
+            <div class="contact-card-value">xintangtang888@gmail.com</div>
+            <div class="contact-card-actions">
+              <a class="btn btn-primary" href="mailto:xintangtang888@gmail.com?subject=%E6%9C%BA%E5%9C%BA%E4%BB%93%E5%BA%93%20jichangku.wiki%20%E8%81%94%E7%B3%BB%E5%92%A8%E8%AF%A2">发送 Gmail 邮件</a>
+              <button class="btn" type="button" data-copy="xintangtang888@gmail.com">复制邮箱地址</button>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-card-title">Telegram 即时联络（快速沟通 / 合作对接）</div>
+            <div class="contact-card-value">@xintangtang</div>
+            <div class="contact-card-actions">
+              <a class="btn btn-primary" href="https://t.me/xintangtang" target="_blank" rel="noopener noreferrer">前往 Telegram 联系</a>
+              <button class="btn" type="button" data-copy="@xintangtang">复制 Telegram 账号</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script defer src="../js/main.js"></script>
+</body>
+</html>

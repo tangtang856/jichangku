@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+Disallow: /.vitepress/
+
+Sitemap: https://jichangku.wiki/sitemap.xml

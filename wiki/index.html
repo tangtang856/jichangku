@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-root="../">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>知识库：机场术语、线路原理与常见问题 | 机场仓库</title>
+  <meta name="description" content="机场仓库知识库栏目，系统解释 IEPL/IPLC 专线、BGP 中转、主流代理协议差异及流量倍率等常见问题。" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#0f766e" />
+  <link rel="icon" type="image/svg+xml" href="../images/favicon.svg" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="canonical" href="https://jichangku.wiki/wiki/" />
+  <meta property="og:site_name" content="机场仓库" />
+  <meta property="og:locale" content="zh_CN" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="知识库：机场术语、线路原理与常见问题 | 机场仓库" />
+  <meta property="og:description" content="机场仓库知识库栏目，系统解释 IEPL/IPLC 专线、BGP 中转、主流代理协议差异及流量倍率等常见问题。" />
+  <meta property="og:url" content="https://jichangku.wiki/wiki/" />
+  <meta property="og:image" content="https://jichangku.wiki/images/cover-wiki.svg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="知识库：机场术语、线路原理与常见问题 | 机场仓库" />
+  <meta name="twitter:description" content="机场仓库知识库栏目，系统解释 IEPL/IPLC 专线、BGP 中转、主流代理协议差异及流量倍率等常见问题。" />
+  <meta name="twitter:image" content="https://jichangku.wiki/images/cover-wiki.svg" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://jichangku.wiki/"},{"@type":"ListItem","position":2,"name":"知识库","item":"https://jichangku.wiki/wiki/"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"知识库：机场术语、线路原理与常见问题","description":"机场仓库知识库栏目，系统解释 IEPL/IPLC 专线、BGP 中转、主流代理协议差异及流量倍率等常见问题。","url":"https://jichangku.wiki/wiki/","inLanguage":"zh-CN","isPartOf":{"@type":"WebSite","name":"机场仓库","url":"https://jichangku.wiki"}}</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="site-brand" href="../index.html">
+        <img src="../images/favicon.svg" alt="机场仓库标志" width="28" height="28" />
+        <span>机场仓库</span>
+      </a>
+      <nav id="site-nav" class="site-nav" aria-label="主导航">
+        <a href="../index.html">首页</a>
+        <a href="../recommend/index.html">机场推荐</a>
+        <a href="../ranking/index.html">机场排行</a>
+        <a href="../reviews/index.html">机场测评</a>
+        <a href="../wiki/index.html" class="active">知识库</a>
+        <a href="../tutorials/index.html">使用教程</a>
+        <a href="../blog/index.html">博客文章</a>
+        <button id="contact-open" class="nav-contact-btn" type="button" aria-label="打开联络我们窗口">联络我们</button>
+      </nav>
+      <div class="header-actions">
+        <button id="search-open" class="btn-icon" type="button" aria-label="打开站内搜索">搜索</button>
+        <button id="theme-toggle" class="btn-icon" type="button" aria-label="切换深浅色主题">外观</button>
+        <button id="menu-toggle" class="btn-icon menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">菜单</button>
+      </div>
+    </div>
+  </header>
+  <div class="doc-layout">
+    <aside class="sidebar" aria-label="栏目侧边栏">
+      <h2 class="sidebar-title">知识库</h2>
+      <ul class="sidebar-list">
+        <li><a href="../wiki/index.html" class="active">知识库总览</a></li>
+        <li><a href="../wiki/iepl-iplc-vs-relay.html">IEPL/IPLC 专线与中转区别</a></li>
+        <li><a href="../wiki/protocols-explained.html">常见代理协议解析</a></li>
+        <li><a href="../wiki/faq.html">机场使用常见问题（FAQ）</a></li>
+      </ul>
+    </aside>
+    <main class="doc-main">
+      <nav class="breadcrumb" aria-label="面包屑导航"><ol><li><a href="../index.html">首页</a></li><li>/</li><li><span aria-current="page">知识库</span></li></ol></nav>
+      
+      <article class="doc-article">
+        
+      <h1>知识库</h1>
+      <img src="../images/cover-wiki.svg" alt="知识库栏目封面：协议原理、专线科普与常见问题" width="800" height="450" />
+      <p>在对比<strong>首选机场推荐</strong>或阅读<a href="../reviews/index.html">机场测评</a>之前，理解几个核心概念能帮你快速识破营销话术，把预算花在真正影响体验的地方。</p>
+      <h2 id="topics">知识库专题索引</h2>
+      <div class="grid grid-3">
+    <article class="card">
+      
+      <div class="card-body">
+        <span class="card-badge">线路原理</span>
+        <h3 class="card-title"><a href="../wiki/iepl-iplc-vs-relay.html">IEPL / IPLC 专线与中转线路的区别与选择</a></h3>
+        <p class="card-summary">解释直连、公网中转与 IEPL/IPLC 专线的技术路径差异，说明为什么晚高峰表现不同。</p>
+        <a class="card-link" href="../wiki/iepl-iplc-vs-relay.html">阅读线路科普 →</a>
+      </div>
+    </article>
+    <article class="card">
+      
+      <div class="card-body">
+        <span class="card-badge">协议科普</span>
+        <h3 class="card-title"><a href="../wiki/protocols-explained.html">常见代理协议解析：SS、Trojan、VLESS、Hysteria2</a></h3>
+        <p class="card-summary">对比四种主流代理协议的加密特点、抗干扰能力、延迟表现及客户端支持情况。</p>
+        <a class="card-link" href="../wiki/protocols-explained.html">查看协议对比 →</a>
+      </div>
+    </article>
+    <article class="card">
+      
+      <div class="card-body">
+        <span class="card-badge">常见问题</span>
+        <h3 class="card-title"><a href="../wiki/faq.html">机场选择与日常使用常见问题（FAQ）</a></h3>
+        <p class="card-summary">解答流量倍率、同时在线设备数、订阅更新失败、节点测速不准等高频问题。</p>
+        <a class="card-link" href="../wiki/faq.html">查看 FAQ 解答 →</a>
+      </div>
+    </article>
+  </div>
+      </article>
+      <aside class="article-footer" aria-label="相关内容与栏目导航">
+        <div class="related-box">
+            <h2>相关内容推荐</h2>
+            <ul>
+              <li><a href="../recommend/index.html">首选机场推荐总览</a> — 结合线路与协议知识挑选服务</li>
+              <li><a href="../tutorials/index.html">使用教程总览</a> — 查看各平台客户端分步配置</li>
+            </ul>
+          </div>
+        
+        <nav class="pager-nav" aria-label="文章顺序导航">
+        <a class="pager-link prev" href="../reviews/globalcloud.html">
+          <span class="pager-label">← 上一篇</span>
+          <span class="pager-title">全球云 测评档案：中转优化 · ¥20 /月起 / 120 GB/月</span>
+        </a>
+        <a class="pager-link next" href="../wiki/iepl-iplc-vs-relay.html">
+          <span class="pager-label">下一篇 →</span>
+          <span class="pager-title">IEPL / IPLC 专线与中转线路的区别与选择</span>
+        </a>
+      </nav>
+      </aside>
+    </main>
+    <aside class="toc" aria-label="本页目录">
+      <div class="toc-title">本页目录</div>
+      <ul>
+        <li><a href="#topics">知识库专题索引</a></li>
+      </ul>
+    </aside>
+  </div>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p><strong>机场仓库（jichangku.wiki）</strong> — 聚焦首选机场推荐、客观实测、知识百科与客户端使用教程。</p>
+      <div class="footer-links" aria-label="页脚导航">
+        <a href="../recommend/index.html">机场推荐</a>
+        <a href="../ranking/index.html">机场排行</a>
+        <a href="../reviews/index.html">机场测评</a>
+        <a href="../wiki/index.html">知识库</a>
+        <a href="../tutorials/index.html">使用教程</a>
+        <a href="../blog/index.html">博客文章</a>
+        <a href="../about.html">关于我们</a>
+        <a href="../disclaimer.html">免责声明</a>
+      </div>
+      <p>© 2027 机场仓库 (jichangku.wiki) · 仅供信息整理与技术学习参考</p>
+    </div>
+  </footer>
+  <div id="search-modal" class="search-modal" role="dialog" aria-modal="true" aria-label="站内搜索">
+    <div class="search-dialog">
+      <div class="search-input-wrap">
+        <input id="search-input" class="search-input" type="search" placeholder="输入关键词搜索：微风、隐形人、飞猫云、首选机场推荐..." aria-label="搜索站内内容" />
+        <button id="search-close" class="btn-icon" type="button">关闭</button>
+      </div>
+      <div id="search-results" class="search-results"></div>
+    </div>
+  </div>
+  <div id="contact-modal" class="search-modal" role="dialog" aria-modal="true" aria-labelledby="contact-modal-title">
+    <div class="search-dialog contact-dialog">
+      <div class="contact-header">
+        <h2 id="contact-modal-title">联络我们 · 商务合作与信息勘误</h2>
+        <button id="contact-close" class="btn-icon" type="button" aria-label="关闭联络窗口">关闭</button>
+      </div>
+      <div class="contact-body">
+        <p class="contact-lead">感谢访问机场仓库（<code>jichangku.wiki</code>）。如您有<strong>机场测评收录申请、套餐资费更新提醒、商务推广合作或内容勘误建议</strong>，欢迎通过以下官方渠道与我们联系，我们通常会在 24 小时内回复处理。</p>
+        <div class="contact-cards">
+          <div class="contact-card">
+            <div class="contact-card-title">Gmail 官方邮箱（商务合作 / 勘误反馈）</div>
+            <div class="contact-card-value">xintangtang888@gmail.com</div>
+            <div class="contact-card-actions">
+              <a class="btn btn-primary" href="mailto:xintangtang888@gmail.com?subject=%E6%9C%BA%E5%9C%BA%E4%BB%93%E5%BA%93%20jichangku.wiki%20%E8%81%94%E7%B3%BB%E5%92%A8%E8%AF%A2">发送 Gmail 邮件</a>
+              <button class="btn" type="button" data-copy="xintangtang888@gmail.com">复制邮箱地址</button>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-card-title">Telegram 即时联络（快速沟通 / 合作对接）</div>
+            <div class="contact-card-value">@xintangtang</div>
+            <div class="contact-card-actions">
+              <a class="btn btn-primary" href="https://t.me/xintangtang" target="_blank" rel="noopener noreferrer">前往 Telegram 联系</a>
+              <button class="btn" type="button" data-copy="@xintangtang">复制 Telegram 账号</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script defer src="../js/main.js"></script>
+</body>
+</html>

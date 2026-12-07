@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="机场排行栏目封面：多维度稳定性与性价比榜单">
+  <rect width="800" height="450" rx="16" fill="#eff6ff"/>
+  <rect x="48" y="48" width="704" height="354" rx="14" fill="#ffffff" stroke="#bfdbfe" stroke-width="2"/>
+  <rect x="84" y="88" width="140" height="34" rx="8" fill="#1d4ed8"/>
+  <text x="154" y="111" text-anchor="middle" fill="#ffffff" font-family="system-ui, sans-serif" font-size="16" font-weight="700">机场排行</text>
+  <text x="84" y="178" fill="#0f172a" font-family="system-ui, sans-serif" font-size="34" font-weight="700">多维度机场排行与梯队整理</text>
+  <text x="84" y="222" fill="#475569" font-family="system-ui, sans-serif" font-size="20">晚高峰可用率 · 专线延迟 · 月付性价比 · 综合评分</text>
+
+  <rect x="84" y="268" width="612" height="28" rx="6" fill="#dbeafe"/>
+  <text x="100" y="287" fill="#1e3a8a" font-family="system-ui, sans-serif" font-size="14" font-weight="700">第一梯队：晚高峰高可用率专线方案（稳定性权重 40%）</text>
+
+  <rect x="84" y="306" width="510" height="28" rx="6" fill="#bfdbfe"/>
+  <text x="100" y="325" fill="#1e3a8a" font-family="system-ui, sans-serif" font-size="14" font-weight="700">第二梯队：BGP 中转 + 专线混合均衡方案</text>
+
+  <rect x="84" y="344" width="400" height="28" rx="6" fill="#93c5fd"/>
+  <text x="100" y="363" fill="#1e3a8a" font-family="system-ui, sans-serif" font-size="14" font-weight="700">第三梯队：实用入门月付性价比方案</text>
+</svg>

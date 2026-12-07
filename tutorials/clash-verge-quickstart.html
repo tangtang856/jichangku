@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-root="../">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clash Verge Rev 新手入门与订阅导入教程 | 机场仓库</title>
+  <meta name="description" content="面向 Windows 与 macOS 用户的 Clash Verge Rev 分步骤使用教程：包含订阅导入、系统代理开启、TUN 模式与节点切换。" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#0f766e" />
+  <link rel="icon" type="image/svg+xml" href="../images/favicon.svg" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="canonical" href="https://jichangku.wiki/tutorials/clash-verge-quickstart.html" />
+  <meta property="og:site_name" content="机场仓库" />
+  <meta property="og:locale" content="zh_CN" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Clash Verge Rev 新手入门与订阅导入教程 | 机场仓库" />
+  <meta property="og:description" content="面向 Windows 与 macOS 用户的 Clash Verge Rev 分步骤使用教程：包含订阅导入、系统代理开启、TUN 模式与节点切换。" />
+  <meta property="og:url" content="https://jichangku.wiki/tutorials/clash-verge-quickstart.html" />
+  <meta property="og:image" content="https://jichangku.wiki/images/cover-tutorials.svg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Clash Verge Rev 新手入门与订阅导入教程 | 机场仓库" />
+  <meta name="twitter:description" content="面向 Windows 与 macOS 用户的 Clash Verge Rev 分步骤使用教程：包含订阅导入、系统代理开启、TUN 模式与节点切换。" />
+  <meta name="twitter:image" content="https://jichangku.wiki/images/cover-tutorials.svg" />
+  <meta property="article:published_time" content="2027-12-07" />
+  <meta property="article:modified_time" content="2027-12-07" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://jichangku.wiki/"},{"@type":"ListItem","position":2,"name":"使用教程","item":"https://jichangku.wiki/tutorials/"},{"@type":"ListItem","position":3,"name":"Clash Verge Rev 新手入门与订阅导入教程","item":"https://jichangku.wiki/tutorials/clash-verge-quickstart.html"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Clash Verge Rev 新手入门与订阅导入教程","description":"面向 Windows 与 macOS 用户的 Clash Verge Rev 分步骤使用教程：包含订阅导入、系统代理开启、TUN 模式与节点切换。","url":"https://jichangku.wiki/tutorials/clash-verge-quickstart.html","mainEntityOfPage":"https://jichangku.wiki/tutorials/clash-verge-quickstart.html","image":["https://jichangku.wiki/images/cover-tutorials.svg"],"inLanguage":"zh-CN","author":{"@type":"Organization","name":"机场仓库编辑组","url":"https://jichangku.wiki"},"publisher":{"@type":"Organization","name":"机场仓库","url":"https://jichangku.wiki"},"datePublished":"2027-12-07","dateModified":"2027-12-07"}</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="site-brand" href="../index.html">
+        <img src="../images/favicon.svg" alt="机场仓库标志" width="28" height="28" />
+        <span>机场仓库</span>
+      </a>
+      <nav id="site-nav" class="site-nav" aria-label="主导航">
+        <a href="../index.html">首页</a>
+        <a href="../recommend/index.html">机场推荐</a>
+        <a href="../ranking/index.html">机场排行</a>
+        <a href="../reviews/index.html">机场测评</a>
+        <a href="../wiki/index.html">知识库</a>
+        <a href="../tutorials/index.html" class="active">使用教程</a>
+        <a href="../blog/index.html">博客文章</a>
+        <button id="contact-open" class="nav-contact-btn" type="button" aria-label="打开联络我们窗口">联络我们</button>
+      </nav>
+      <div class="header-actions">
+        <button id="search-open" class="btn-icon" type="button" aria-label="打开站内搜索">搜索</button>
+        <button id="theme-toggle" class="btn-icon" type="button" aria-label="切换深浅色主题">外观</button>
+        <button id="menu-toggle" class="btn-icon menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">菜单</button>
+      </div>
+    </div>
+  </header>
+  <div class="doc-layout">
+    <aside class="sidebar" aria-label="栏目侧边栏">
+      <h2 class="sidebar-title">使用教程</h2>
+      <ul class="sidebar-list">
+        <li><a href="../tutorials/index.html">教程目录与平台选择</a></li>
+        <li><a href="../tutorials/clash-verge-quickstart.html" class="active">Clash Verge Rev 入门教程</a></li>
+        <li><a href="../tutorials/shadowrocket-ios-guide.html">Shadowrocket (iOS) 配置指南</a></li>
+      </ul>
+    </aside>
+    <main class="doc-main">
+      <nav class="breadcrumb" aria-label="面包屑导航"><ol><li><a href="../index.html">首页</a></li><li>/</li><li><a href="../tutorials/index.html">使用教程</a></li><li>/</li><li><span aria-current="page">Clash Verge Rev 新手入门与订阅导入教程</span></li></ol></nav>
+      <div class="article-meta" aria-label="文章信息与时效性说明">
+      <div class="meta-row">
+        <span><strong>整理：</strong>机场仓库编辑组</span>
+        <span><strong>更新日期：</strong>2027-12-07</span>
+        <span><strong>适用时间：</strong>2027年12月（适用于 Clash Verge Rev v1.7+ / v2.x）</span>
+        <span><strong>信息来源：</strong>桌面客户端通用配置流程整理</span>
+      </div>
+      <div class="meta-tags"><span class="tag">使用教程</span><span class="tag">Clash Verge Rev</span><span class="tag">Windows</span><span class="tag">macOS</span></div>
+    </div>
+      <article class="doc-article">
+        
+      <h1>Clash Verge Rev 新手入门与订阅导入教程</h1>
+      <p>Clash Verge Rev 是目前 Windows 与 macOS 平台上主流的开源图形客户端之一，基于 Mihomo 内核，兼容绝大多数机场订阅格式。</p>
+      <h2 id="step1">第一步：获取并安装客户端</h2>
+      <ol>
+        <li>前往 Clash Verge Rev 官方 GitHub Releases 页面，根据系统架构下载对应安装包（Windows 常见为 <code>x64-setup.exe</code>，Apple Silicon Mac 为 <code>aarch64.dmg</code>）。</li>
+        <li>安装完成后启动软件；如遇系统安全提示，确认文件来源为官方发布页后允许运行。</li>
+      </ol>
+      <h2 id="step2">第二步：导入机场订阅链接</h2>
+      <ol>
+        <li>登录你所使用的机场控制面板，复制 <strong>Clash 订阅链接</strong>。</li>
+        <li>打开 Clash Verge Rev 左侧菜单的 <strong>「订阅（Profiles）」</strong>。</li>
+        <li>将链接粘贴到顶部输入框中，点击 <strong>「导入（Import）」</strong>。</li>
+        <li>导入成功后，点击新生成的订阅卡片使其处于<strong>高亮选中状态</strong>。</li>
+      </ol>
+      <h2 id="step3">第三步：选择节点与开启代理</h2>
+      <ol>
+        <li>点击左侧 <strong>「代理（Proxies）」</strong>，选择 <strong>「规则（Rule）」</strong> 模式（国内网站直连，海外流量走代理）。</li>
+        <li>在策略组中选择延迟较低、符合你需求的节点（如使用 AI 工具可手动固定美国或日本节点）。</li>
+        <li>进入左侧 <strong>「设置（Settings）」</strong>，打开 <strong>「系统代理（System Proxy）」</strong> 开关即可开始使用。</li>
+      </ol>
+      <h2 id="step4">第四步：何时需要开启 TUN 模式？</h2>
+      <p>如果发现浏览器可以正常访问，但命令行工具（如 <code>git</code>、<code>curl</code>）或部分桌面应用未走代理，可在「设置」中开启 <strong>「TUN 模式」</strong>（首次开启需安装虚拟网卡服务并授予管理员权限）。</p>
+      <div class="callout">
+        <span class="callout-title">排错建议</span>
+        若导入订阅提示超时或失败，可先检查系统时间是否准确，并参考 <a href="../wiki/faq.html">机场使用常见问题（FAQ）</a> 进行排查。
+      </div>
+      </article>
+      <aside class="article-footer" aria-label="相关内容与栏目导航">
+        <div class="related-box">
+            <h2>相关内容推荐</h2>
+            <ul>
+              <li><a href="../recommend/index.html">首选机场推荐总览</a> — 尚未选定服务？先看场景推荐</li>
+              <li><a href="../wiki/protocols-explained.html">常见代理协议解析</a> — 了解 Mihomo 内核支持的协议类型</li>
+            </ul>
+          </div>
+        <div class="back-links">
+            <a class="btn" href="../tutorials/index.html">← 返回「使用教程」栏目</a>
+            <a class="btn btn-primary" href="../recommend/index.html">查看首选机场推荐 →</a>
+          </div>
+        <nav class="pager-nav" aria-label="文章顺序导航">
+        <a class="pager-link prev" href="../tutorials/index.html">
+          <span class="pager-label">← 上一篇</span>
+          <span class="pager-title">使用教程：主流客户端安装与订阅配置指南</span>
+        </a>
+        <a class="pager-link next" href="../tutorials/shadowrocket-ios-guide.html">
+          <span class="pager-label">下一篇 →</span>
+          <span class="pager-title">iOS 小火箭（Shadowrocket）配置与分流教程</span>
+        </a>
+      </nav>
+      </aside>
+    </main>
+    <aside class="toc" aria-label="本页目录">
+      <div class="toc-title">本页目录</div>
+      <ul>
+        <li><a href="#step1">第一步：获取并安装客户端</a></li>
+        <li><a href="#step2">第二步：导入机场订阅链接</a></li>
+        <li><a href="#step3">第三步：选择节点与开启代理</a></li>
+        <li><a href="#step4">第四步：何时需要开启 TUN 模式？</a></li>
+      </ul>
+    </aside>
+  </div>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p><strong>机场仓库（jichangku.wiki）</strong> — 聚焦首选机场推荐、客观实测、知识百科与客户端使用教程。</p>
+      <div class="footer-links" aria-label="页脚导航">
+        <a href="../recommend/index.html">机场推荐</a>
+        <a href="../ranking/index.html">机场排行</a>
+        <a href="../reviews/index.html">机场测评</a>
+        <a href="../wiki/index.html">知识库</a>
+        <a href="../tutorials/index.html">使用教程</a>
+        <a href="../blog/index.html">博客文章</a>
+        <a href="../about.html">关于我们</a>
+        <a href="../disclaimer.html">免责声明</a>
+      </div>
+      <p>© 2027 机场仓库 (jichangku.wiki) · 仅供信息整理与技术学习参考</p>
+    </div>
+  </footer>
+  <div id="search-modal" class="search-modal" role="dialog" aria-modal="true" aria-label="站内搜索">
+    <div class="search-dialog">
+      <div class="search-input-wrap">
+        <input id="search-input" class="search-input" type="search" placeholder="输入关键词搜索：微风、隐形人、飞猫云、首选机场推荐..." aria-label="搜索站内内容" />
+        <button id="search-close" class="btn-icon" type="button">关闭</button>
+      </div>
+      <div id="search-results" class="search-results"></div>
+    </div>
+  </div>
+  <div id="contact-modal" class="search-modal" role="dialog" aria-modal="true" aria-labelledby="contact-modal-title">
+    <div class="search-dialog contact-dialog">
+      <div class="contact-header">
+        <h2 id="contact-modal-title">联络我们 · 商务合作与信息勘误</h2>
+        <button id="contact-close" class="btn-icon" type="button" aria-label="关闭联络窗口">关闭</button>
+      </div>
+      <div class="contact-body">
+        <p class="contact-lead">感谢访问机场仓库（<code>jichangku.wiki</code>）。如您有<strong>机场测评收录申请、套餐资费更新提醒、商务推广合作或内容勘误建议</strong>，欢迎通过以下官方渠道与我们联系，我们通常会在 24 小时内回复处理。</p>
+        <div class="contact-cards">
+          <div class="contact-card">
+            <div class="contact-card-title">Gmail 官方邮箱（商务合作 / 勘误反馈）</div>
+            <div class="contact-card-value">xintangtang888@gmail.com</div>
+            <div class="contact-card-actions">
+              <a class="btn btn-primary" href="mailto:xintangtang888@gmail.com?subject=%E6%9C%BA%E5%9C%BA%E4%BB%93%E5%BA%93%20jichangku.wiki%20%E8%81%94%E7%B3%BB%E5%92%A8%E8%AF%A2">发送 Gmail 邮件</a>
+              <button class="btn" type="button" data-copy="xintangtang888@gmail.com">复制邮箱地址</button>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-card-title">Telegram 即时联络（快速沟通 / 合作对接）</div>
+            <div class="contact-card-value">@xintangtang</div>
+            <div class="contact-card-actions">
+              <a class="btn btn-primary" href="https://t.me/xintangtang" target="_blank" rel="noopener noreferrer">前往 Telegram 联系</a>
+              <button class="btn" type="button" data-copy="@xintangtang">复制 Telegram 账号</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script defer src="../js/main.js"></script>
+</body>
+</html>

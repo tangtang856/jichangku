@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img" aria-label="机场仓库首页插图：首选机场推荐与网络节点整理">
+  <rect width="640" height="400" rx="20" fill="#f0fdfa"/>
+  <rect x="36" y="36" width="568" height="328" rx="16" fill="#ffffff" stroke="#ccfbf1" stroke-width="2"/>
+  <rect x="68" y="68" width="160" height="30" rx="8" fill="#0f766e"/>
+  <text x="148" y="88" text-anchor="middle" fill="#ffffff" font-family="system-ui, sans-serif" font-size="14" font-weight="700">jichangku.wiki</text>
+  <text x="68" y="132" fill="#475569" font-family="system-ui, sans-serif" font-size="16" font-weight="600">客观记录 · 按场景筛选稳定跨境网络服务</text>
+
+  <rect x="68" y="160" width="236" height="84" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+  <circle cx="94" cy="190" r="8" fill="#14b8a6"/>
+  <text x="112" y="195" fill="#0f172a" font-family="system-ui, sans-serif" font-size="15" font-weight="700">机场推荐与排行</text>
+  <text x="86" y="224" fill="#64748b" font-family="system-ui, sans-serif" font-size="13">AI / 流媒体 / 办公 / 月付</text>
+
+  <rect x="328" y="160" width="244" height="84" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+  <circle cx="354" cy="190" r="8" fill="#0284c7"/>
+  <text x="372" y="195" fill="#0f172a" font-family="system-ui, sans-serif" font-size="15" font-weight="700">实测档案与教程</text>
+  <text x="346" y="224" fill="#64748b" font-family="system-ui, sans-serif" font-size="13">晚高峰测速 · 客户端分步配置</text>
+
+  <rect x="68" y="264" width="236" height="68" rx="12" fill="#f0fdfa" stroke="#5eead4"/>
+  <text x="186" y="304" text-anchor="middle" fill="#0f766e" font-family="system-ui, sans-serif" font-size="16" font-weight="700">首选机场推荐</text>
+
+  <rect x="328" y="264" width="244" height="68" rx="12" fill="#f0fdfa" stroke="#5eead4"/>
+  <text x="450" y="304" text-anchor="middle" fill="#0f766e" font-family="system-ui, sans-serif" font-size="16" font-weight="700">知识库与实测</text>
+</svg>

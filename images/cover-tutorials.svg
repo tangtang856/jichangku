@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="使用教程栏目封面：多平台客户端安装与订阅配置步骤">
+  <rect width="800" height="450" rx="16" fill="#f5f3ff"/>
+  <rect x="48" y="48" width="704" height="354" rx="14" fill="#ffffff" stroke="#ddd6fe" stroke-width="2"/>
+  <rect x="84" y="88" width="140" height="34" rx="8" fill="#6d28d9"/>
+  <text x="154" y="111" text-anchor="middle" fill="#ffffff" font-family="system-ui, sans-serif" font-size="16" font-weight="700">使用教程</text>
+  <text x="84" y="178" fill="#0f172a" font-family="system-ui, sans-serif" font-size="34" font-weight="700">分步骤客户端配置与分流教程</text>
+  <text x="84" y="222" fill="#475569" font-family="system-ui, sans-serif" font-size="20">Windows · macOS · iOS · Android · 路由器配置</text>
+
+  <rect x="84" y="276" width="186" height="72" rx="10" fill="#ede9fe" stroke="#c4b5fd"/>
+  <text x="177" y="308" text-anchor="middle" fill="#5b21b6" font-family="system-ui, sans-serif" font-size="16" font-weight="700">1. 安装客户端</text>
+  <text x="177" y="332" text-anchor="middle" fill="#6d28d9" font-family="system-ui, sans-serif" font-size="13">Clash Verge / 小火箭</text>
+
+  <rect x="296" y="276" width="186" height="72" rx="10" fill="#ede9fe" stroke="#c4b5fd"/>
+  <text x="389" y="308" text-anchor="middle" fill="#5b21b6" font-family="system-ui, sans-serif" font-size="16" font-weight="700">2. 导入订阅</text>
+  <text x="389" y="332" text-anchor="middle" fill="#6d28d9" font-family="system-ui, sans-serif" font-size="13">同步节点与规则</text>
+
+  <rect x="508" y="276" width="186" height="72" rx="10" fill="#ede9fe" stroke="#c4b5fd"/>
+  <text x="601" y="308" text-anchor="middle" fill="#5b21b6" font-family="system-ui, sans-serif" font-size="16" font-weight="700">3. 开启分流</text>
+  <text x="601" y="332" text-anchor="middle" fill="#6d28d9" font-family="system-ui, sans-serif" font-size="13">Rule 模式 / TUN</text>
+</svg>

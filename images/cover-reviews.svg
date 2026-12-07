@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="机场测评栏目封面：节点速度、解锁能力与稳定性实测">
+  <rect width="800" height="450" rx="16" fill="#f8fafc"/>
+  <rect x="48" y="48" width="704" height="354" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="84" y="88" width="140" height="34" rx="8" fill="#0f172a"/>
+  <text x="154" y="111" text-anchor="middle" fill="#ffffff" font-family="system-ui, sans-serif" font-size="16" font-weight="700">机场测评</text>
+  <text x="84" y="178" fill="#0f172a" font-family="system-ui, sans-serif" font-size="34" font-weight="700">具体机场服务实测与评估记录</text>
+  <text x="84" y="222" fill="#475569" font-family="system-ui, sans-serif" font-size="20">线路架构 · 晚高峰测速 · 流媒体解锁 · 资费与售后</text>
+
+  <rect x="84" y="270" width="612" height="88" rx="10" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text x="108" y="304" fill="#0f172a" font-family="system-ui, sans-serif" font-size="16" font-weight="700">统一实测记录标准：测试宽带 · 晚高峰 20:00–23:00 · 更新日期</text>
+  <text x="108" y="334" fill="#475569" font-family="system-ui, sans-serif" font-size="14">每篇测评均标注线路类型、支持协议、月付起步价与解锁状态核查时间</text>
+</svg>

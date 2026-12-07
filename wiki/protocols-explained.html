@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-root="../">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>常见代理协议解析：Shadowsocks、Trojan、VLESS 与 Hysteria2 | 机场仓库</title>
+  <meta name="description" content="对比 Shadowsocks、Trojan、VLESS 与 Hysteria2 四种主流代理协议的特点、适用网络环境与客户端兼容性。" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#0f766e" />
+  <link rel="icon" type="image/svg+xml" href="../images/favicon.svg" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="canonical" href="https://jichangku.wiki/wiki/protocols-explained.html" />
+  <meta property="og:site_name" content="机场仓库" />
+  <meta property="og:locale" content="zh_CN" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="常见代理协议解析：Shadowsocks、Trojan、VLESS 与 Hysteria2 | 机场仓库" />
+  <meta property="og:description" content="对比 Shadowsocks、Trojan、VLESS 与 Hysteria2 四种主流代理协议的特点、适用网络环境与客户端兼容性。" />
+  <meta property="og:url" content="https://jichangku.wiki/wiki/protocols-explained.html" />
+  <meta property="og:image" content="https://jichangku.wiki/images/cover-wiki.svg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="常见代理协议解析：Shadowsocks、Trojan、VLESS 与 Hysteria2 | 机场仓库" />
+  <meta name="twitter:description" content="对比 Shadowsocks、Trojan、VLESS 与 Hysteria2 四种主流代理协议的特点、适用网络环境与客户端兼容性。" />
+  <meta name="twitter:image" content="https://jichangku.wiki/images/cover-wiki.svg" />
+  <meta property="article:published_time" content="2027-12-07" />
+  <meta property="article:modified_time" content="2027-12-07" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://jichangku.wiki/"},{"@type":"ListItem","position":2,"name":"知识库","item":"https://jichangku.wiki/wiki/"},{"@type":"ListItem","position":3,"name":"常见代理协议解析：Shadowsocks、Trojan、VLESS 与 Hysteria2","item":"https://jichangku.wiki/wiki/protocols-explained.html"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"常见代理协议解析：Shadowsocks、Trojan、VLESS 与 Hysteria2","description":"对比 Shadowsocks、Trojan、VLESS 与 Hysteria2 四种主流代理协议的特点、适用网络环境与客户端兼容性。","url":"https://jichangku.wiki/wiki/protocols-explained.html","mainEntityOfPage":"https://jichangku.wiki/wiki/protocols-explained.html","image":["https://jichangku.wiki/images/cover-wiki.svg"],"inLanguage":"zh-CN","author":{"@type":"Organization","name":"机场仓库编辑组","url":"https://jichangku.wiki"},"publisher":{"@type":"Organization","name":"机场仓库","url":"https://jichangku.wiki"},"datePublished":"2027-12-07","dateModified":"2027-12-07"}</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="site-brand" href="../index.html">
+        <img src="../images/favicon.svg" alt="机场仓库标志" width="28" height="28" />
+        <span>机场仓库</span>
+      </a>
+      <nav id="site-nav" class="site-nav" aria-label="主导航">
+        <a href="../index.html">首页</a>
+        <a href="../recommend/index.html">机场推荐</a>
+        <a href="../ranking/index.html">机场排行</a>
+        <a href="../reviews/index.html">机场测评</a>
+        <a href="../wiki/index.html" class="active">知识库</a>
+        <a href="../tutorials/index.html">使用教程</a>
+        <a href="../blog/index.html">博客文章</a>
+        <button id="contact-open" class="nav-contact-btn" type="button" aria-label="打开联络我们窗口">联络我们</button>
+      </nav>
+      <div class="header-actions">
+        <button id="search-open" class="btn-icon" type="button" aria-label="打开站内搜索">搜索</button>
+        <button id="theme-toggle" class="btn-icon" type="button" aria-label="切换深浅色主题">外观</button>
+        <button id="menu-toggle" class="btn-icon menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">菜单</button>
+      </div>
+    </div>
+  </header>
+  <div class="doc-layout">
+    <aside class="sidebar" aria-label="栏目侧边栏">
+      <h2 class="sidebar-title">知识库</h2>
+      <ul class="sidebar-list">
+        <li><a href="../wiki/index.html">知识库总览</a></li>
+        <li><a href="../wiki/iepl-iplc-vs-relay.html">IEPL/IPLC 专线与中转区别</a></li>
+        <li><a href="../wiki/protocols-explained.html" class="active">常见代理协议解析</a></li>
+        <li><a href="../wiki/faq.html">机场使用常见问题（FAQ）</a></li>
+      </ul>
+    </aside>
+    <main class="doc-main">
+      <nav class="breadcrumb" aria-label="面包屑导航"><ol><li><a href="../index.html">首页</a></li><li>/</li><li><a href="../wiki/index.html">知识库</a></li><li>/</li><li><span aria-current="page">常见代理协议解析：Shadowsocks、Trojan、VLESS 与 Hysteria2</span></li></ol></nav>
+      <div class="article-meta" aria-label="文章信息与时效性说明">
+      <div class="meta-row">
+        <span><strong>整理：</strong>机场仓库编辑组</span>
+        <span><strong>更新日期：</strong>2027-12-07</span>
+        <span><strong>适用时间：</strong>2027年适用</span>
+        <span><strong>信息来源：</strong>公开协议文档与客户端兼容整理</span>
+      </div>
+      <div class="meta-tags"><span class="tag">知识库</span><span class="tag">代理协议</span><span class="tag">Hysteria2</span><span class="tag">VLESS</span></div>
+    </div>
+      <article class="doc-article">
+        
+      <h1>常见代理协议解析：Shadowsocks、Trojan、VLESS 与 Hysteria2</h1>
+      <p>对于普通用户来说，<strong>节点线路质量（专线 vs 中转）通常比协议本身更影响速度</strong>，但了解常见协议的差异，有助于你在切换客户端或排查断流时做出正确判断。</p>
+      <h2 id="table">主流协议横向对比</h2>
+      <table>
+        <thead><tr><th>协议名称</th><th>核心特点</th><th>常见优势</th><th>客户端兼容性</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Shadowsocks (SS)</strong></td><td>轻量加密代理，常与专线配合使用</td><td>开销低、速度快、几乎全平台支持</td><td>极佳</td></tr>
+          <tr><td><strong>Trojan</strong></td><td>伪装成标准 HTTPS 流量（TLS）</td><td>隐蔽性好、兼容性高</td><td>极佳</td></tr>
+          <tr><td><strong>VLESS (Reality)</strong></td><td>新一代轻量协议，可减少额外 TLS 握手特征</td><td>抗识别能力强、适合复杂网络环境</td><td>良好（需较新内核）</td></tr>
+          <tr><td><strong>Hysteria2</strong></td><td>基于 QUIC / UDP 的拥塞控制优化协议</td><td>弱网与高丢包环境下吞吐量表现突出</td><td>良好（部分校园/企业网可能限 UDP）</td></tr>
+        </tbody>
+      </table>
+      <h2 id="advice">实用选择建议</h2>
+      <ul>
+        <li>如果使用 <strong>IEPL/IPLC 专线机场</strong>，Shadowsocks、Trojan 或 VLESS 往往已经足够快且稳定。</li>
+        <li>如果本地网络存在一定丢包，可以尝试支持 <strong>Hysteria2</strong> 的节点（例如大佬云支持 Hysteria2）；若发现公司或校园网限制了 UDP 流量，则应切回基于 TCP/TLS 的 Trojan 或 VLESS 节点。</li>
+      </ul>
+      </article>
+      <aside class="article-footer" aria-label="相关内容与栏目导航">
+        <div class="related-box">
+            <h2>相关内容推荐</h2>
+            <ul>
+              <li><a href="../tutorials/clash-verge-quickstart.html">Clash Verge Rev 入门教程</a> — 支持多协议的主流桌面客户端配置</li>
+              <li><a href="../tutorials/shadowrocket-ios-guide.html">Shadowrocket (iOS) 配置指南</a> — 全面支持上述协议的 iOS 客户端</li>
+            </ul>
+          </div>
+        <div class="back-links">
+            <a class="btn" href="../wiki/index.html">← 返回「知识库」栏目</a>
+            <a class="btn btn-primary" href="../recommend/index.html">查看首选机场推荐 →</a>
+          </div>
+        <nav class="pager-nav" aria-label="文章顺序导航">
+        <a class="pager-link prev" href="../wiki/iepl-iplc-vs-relay.html">
+          <span class="pager-label">← 上一篇</span>
+          <span class="pager-title">IEPL / IPLC 专线与中转线路的区别与选择</span>
+        </a>
+        <a class="pager-link next" href="../wiki/faq.html">
+          <span class="pager-label">下一篇 →</span>
+          <span class="pager-title">机场选择与日常使用常见问题（FAQ）</span>
+        </a>
+      </nav>
+      </aside>
+    </main>
+    <aside class="toc" aria-label="本页目录">
+      <div class="toc-title">本页目录</div>
+      <ul>
+        <li><a href="#table">主流协议横向对比</a></li>
+        <li><a href="#advice">实用选择建议</a></li>
+      </ul>
+    </aside>
+  </div>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p><strong>机场仓库（jichangku.wiki）</strong> — 聚焦首选机场推荐、客观实测、知识百科与客户端使用教程。</p>
+      <div class="footer-links" aria-label="页脚导航">
+        <a href="../recommend/index.html">机场推荐</a>
+        <a href="../ranking/index.html">机场排行</a>
+        <a href="../reviews/index.html">机场测评</a>
+        <a href="../wiki/index.html">知识库</a>
+        <a href="../tutorials/index.html">使用教程</a>
+        <a href="../blog/index.html">博客文章</a>
+        <a href="../about.html">关于我们</a>
+        <a href="../disclaimer.html">免责声明</a>
+      </div>
+      <p>© 2027 机场仓库 (jichangku.wiki) · 仅供信息整理与技术学习参考</p>
+    </div>
+  </footer>
+  <div id="search-modal" class="search-modal" role="dialog" aria-modal="true" aria-label="站内搜索">
+    <div class="search-dialog">
+      <div class="search-input-wrap">
+        <input id="search-input" class="search-input" type="search" placeholder="输入关键词搜索：微风、隐形人、飞猫云、首选机场推荐..." aria-label="搜索站内内容" />
+        <button id="search-close" class="btn-icon" type="button">关闭</button>
+      </div>
+      <div id="search-results" class="search-results"></div>
+    </div>
+  </div>
+  <div id="contact-modal" class="search-modal" role="dialog" aria-modal="true" aria-labelledby="contact-modal-title">
+    <div class="search-dialog contact-dialog">
+      <div class="contact-header">
+        <h2 id="contact-modal-title">联络我们 · 商务合作与信息勘误</h2>
+        <button id="contact-close" class="btn-icon" type="button" aria-label="关闭联络窗口">关闭</button>
+      </div>
+      <div class="contact-body">
+        <p class="contact-lead">感谢访问机场仓库（<code>jichangku.wiki</code>）。如您有<strong>机场测评收录申请、套餐资费更新提醒、商务推广合作或内容勘误建议</strong>，欢迎通过以下官方渠道与我们联系，我们通常会在 24 小时内回复处理。</p>
+        <div class="contact-cards">
+          <div class="contact-card">
+            <div class="contact-card-title">Gmail 官方邮箱（商务合作 / 勘误反馈）</div>
+            <div class="contact-card-value">xintangtang888@gmail.com</div>
+            <div class="contact-card-actions">
+              <a class="btn btn-primary" href="mailto:xintangtang888@gmail.com?subject=%E6%9C%BA%E5%9C%BA%E4%BB%93%E5%BA%93%20jichangku.wiki%20%E8%81%94%E7%B3%BB%E5%92%A8%E8%AF%A2">发送 Gmail 邮件</a>
+              <button class="btn" type="button" data-copy="xintangtang888@gmail.com">复制邮箱地址</button>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-card-title">Telegram 即时联络（快速沟通 / 合作对接）</div>
+            <div class="contact-card-value">@xintangtang</div>
+            <div class="contact-card-actions">
+              <a class="btn btn-primary" href="https://t.me/xintangtang" target="_blank" rel="noopener noreferrer">前往 Telegram 联系</a>
+              <button class="btn" type="button" data-copy="@xintangtang">复制 Telegram 账号</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script defer src="../js/main.js"></script>
+</body>
+</html>
